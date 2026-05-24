@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semanın Mağazası</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Semanın Mağazası</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="pages/urunler.html">Ürünler</a></li>
+            <li><a href="pages/sepet.html">Sepet</a></li>
+            <li><a href="pages/iletisim.html">İletişim</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="karsilama">
+            <h1>Semanın Mağazası'na Hoş Geldiniz!</h1>
+            <p> En seçkin kozmetik ve parfüm ürünleri burada.</p>
+        </div>
+
+        <div class="quiz-kutu">
+            <h3>🎁 İndirim Kazanmak İçin Quizi Çöz!</h3>
+            <p id="soru">Soru: Genellikle hangi parfüm notası tenden en son uçar (en kalıcıdır)?</p>
+            
+            <button class="quiz-btn" onclick="cevapKontrol('Çiçeksi')">Çiçeksi</button>
+            <button class="quiz-btn" onclick="cevapKontrol('Odunsu')">Odunsu</button>
+            <button class="quiz-btn" onclick="cevapKontrol('Turunçgil')">Turunçgil</button>
+            
+            <p id="quiz-sonuc"></p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Semanın Mağazası &copy; 2026</p>
+    </footer>
+
+    <script src="scripts/myscript.js"></script>
+</body>
+</html>

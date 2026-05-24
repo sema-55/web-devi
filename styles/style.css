@@ -1,0 +1,440 @@
+/* --- 1. GENEL AYARLAR --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    min-height: 80vh;
+    padding: 20px;
+}
+
+/* --- 2. MENÜ (NAVBAR) TASARIMI --- */
+.navbar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    background-color: #2c3e50; 
+    padding: 15px 40px; 
+}
+
+.navbar .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none; 
+    display: flex; 
+    gap: 20px; 
+}
+
+.nav-links li a {
+    color: white; 
+    text-decoration: none; 
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #f1c40f; 
+}
+
+/* --- 3. ALT BİLGİ (FOOTER) TASARIMI --- */
+.footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+/* --- 4. ÜRÜNLER SAYFASI (GRID) TASARIMI --- */
+.urun-grid {
+    display: grid; /*  grid yapısı */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Mobil uyumluluk */
+    gap: 30px; 
+    padding: 40px;
+}
+
+.urun-kart {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+    background-color: #f9f9f9;
+}
+
+.urun-kart:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.urun-kart img {
+    max-width: 100%;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.urun-kart .fiyat {
+    display: block;
+    font-size: 20px;
+    color: #e74c3c;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.detay-btn {
+    display: inline-block;
+    background-color: #2c3e50;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.detay-btn:hover {
+    background-color: #34495e;
+}/* --- 1. GENEL AYARLAR --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    min-height: 80vh;
+    padding: 20px;
+}
+
+/* --- 2. MENÜ (NAVBAR) TASARIMI --- */
+.navbar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    background-color: #2c3e50; 
+    padding: 15px 40px; 
+}
+
+.navbar .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none; 
+    display: flex; 
+    gap: 20px; 
+}
+
+.nav-links li a {
+    color: white; 
+    text-decoration: none; 
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #f1c40f; 
+}
+
+/* --- 3. ALT BİLGİ (FOOTER) TASARIMI --- */
+.footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+/* --- 4. ÜRÜNLER SAYFASI (GRID) TASARIMI --- */
+.urun-grid {
+    display: grid; /* grid yapısı */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Mobil uyumluluk */
+    gap: 30px; 
+    padding: 40px;
+}
+
+.urun-kart {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+    background-color: #f9f9f9;
+}
+
+.urun-kart:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.urun-kart img {
+    max-width: 100%;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.urun-kart .fiyat {
+    display: block;
+    font-size: 20px;
+    color: #e74c3c;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.detay-btn {
+    display: inline-block;
+    background-color: #2c3e50;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.detay-btn:hover {
+    background-color: #34495e;
+}/* --- 1. GENEL AYARLAR --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    min-height: 80vh;
+    padding: 20px;
+}
+
+/* --- 2. MENÜ (NAVBAR) TASARIMI --- */
+.navbar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    background-color: #2c3e50; 
+    padding: 15px 40px; 
+}
+
+.navbar .logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none; 
+    display: flex; 
+    gap: 20px; 
+}
+
+.nav-links li a {
+    color: white; 
+    text-decoration: none; 
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #f1c40f; 
+}
+
+/* --- 3. ALT BİLGİ (FOOTER) TASARIMI --- */
+.footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+/* --- 4. ÜRÜNLER SAYFASI (GRID) TASARIMI --- */
+.urun-grid {
+    display: grid; /*  grid yapısı */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Mobil uyumluluk */
+    gap: 30px; 
+    padding: 40px;
+}
+
+.urun-kart {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+    background-color: #f9f9f9;
+}
+
+.urun-kart:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.urun-kart img {
+    max-width: 100%;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.urun-kart .fiyat {
+    display: block;
+    font-size: 20px;
+    color: #e74c3c;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.detay-btn {
+    display: inline-block;
+    background-color: #2c3e50;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.detay-btn:hover {
+    background-color: #34495e;
+}
+/* --- 6. SEPET SAYFASI TASARIMI --- */
+.sepet-kutu {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.sepet-tablo {
+    width: 100%;
+    border-collapse: collapse; /* Tablo hücreleri arasındaki boşlukları birleştirir */
+    margin-bottom: 20px;
+}
+
+.sepet-tablo th, .sepet-tablo td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd; /* Alt çizgi efekti */
+}
+
+.sepet-tablo th {
+    background-color: #f9f9f9;
+}
+
+.sepet-alt {
+    display: flex; /* Toplam tutar ve butonu yan yana dizmek için */
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.satin-al-btn {
+    background-color: #27ae60;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.satin-al-btn:hover {
+    background-color: #219150;
+}
+/* --- 7. İLETİŞİM SAYFASI TASARIMI --- */
+.iletisim-kutu {
+    max-width: 600px; /* Formun çok fazla genişlemesini engeller */
+    margin: 30px auto; /* Formu sayfanın ortasına alır */
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.form-grup {
+    margin-bottom: 20px;
+}
+
+.form-grup label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Input (metin kutusu) ve Textarea (mesaj kutusu) ayarları */
+.form-grup input, 
+.form-grup textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Kutulara tıklanınca çıkan mavi kenarlığı kendi rengimize uyarlıyoruz */
+.form-grup input:focus, 
+.form-grup textarea:focus {
+    outline: none;
+    border-color: #2c3e50;
+}
+
+.gonder-btn {
+    width: 100%; /* Butonu formu kaplayacak kadar genişletir */
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gonder-btn:hover {
+    background-color: #34495e;
+}
+/* --- 8. JAVASCRIPT QUIZ TASARIMI --- */
+.karsilama {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.quiz-kutu {
+    background-color: #fce4ec; /* Açık pembe tatlı bir arka plan */
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto; /* Kutuyu sayfanın ortasına alır */
+    border: 2px dashed #e91e63;
+}
+
+.quiz-btn {
+    background-color: #e91e63;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 10px 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.quiz-btn:hover {
+    background-color: #c2185b;
+}
+
+#quiz-sonuc {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 18px;
+}
